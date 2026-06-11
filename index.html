@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOUAIY LETIFI | Soutenance de Stage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@400;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="custom-cursor"></div>
+
+  <nav class="navbar">
+    <div class="logo">LOUAIY LETIFI<span class="dot">.</span></div>
+    <div class="nav-links">
+      <a href="#work">TRAVAUX</a>
+      <a href="#mission">MISSION</a>
+      <a href="#planning">PLANNING</a>
+      <a href="#contact" class="nav-cta">CONTACT •</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-container">
+      <span class="badge">STAGE FIN D'ANNÉE • 2026</span>
+      <h1 class="hero-title">RAPPORT DE<br><span class="outline">STAGE</span></h1>
+      <p class="hero-sub">Développeur Web Junior. Analyse de mon immersion professionnelle et présentation de mes
+        livrables à Lyon.</p>
+      <div class="hero-btns">
+        <a href="#planning" class="main-btn">VOIR LE PARCOURS</a>
+        <a href="#work" class="main-btn secondary">LES RÉALISATIONS</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="work-section" id="work">
+    <h2 class="section-title">TRAVAUX<br><span class="outline">TECHNIQUES</span></h2>
+    <div class="work-grid">
+
+      <a href="formation.html" class="card-link">
+        <div class="card card-blue">
+          <div class="card-img-container">
+            <img src="html et css.png" alt="Formation HTML & CSS">
+          </div>
+          <div class="card-content">
+            <span class="tag">PROJET 01</span>
+            <h3>Développeur Web Junior</h3>
+            <p>Analyse de mon immersion professionnelle de 1ère année au sein du pôle technique de DIMO Software à
+              Limonest, et présentation de mes réalisations graphiques et techniques.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="seo.html" class="card-link">
+        <div class="card card-pink">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800" alt="Optimisation SEO">
+          </div>
+          <div class="card-content">
+            <span class="tag">PROJET 02</span>
+            <h3>STRATÉGIE & OPTIMISATION SEO</h3>
+            <p>Gain de 25% de performance sur les scores Lighthouse. Cliquez pour voir les outils utilisés et les audits
+              d'analyse.</p>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="about-section" id="mission">
+    <h2 class="section-title">OBJECTIFS<br><span class="outline">& MISSIONS</span></h2>
+    <div class="info-grid">
+      <div class="info-box">
+        <h3>RÉPONSE AUX DEMANDES</h3>
+        <p>Immersion au sein du pôle technique de DIMO Software. Traitement des demandes d'évolution concernant les
+          applicatifs web de l'entreprise, diagnostic d'anomalies d'affichage (UI) et correction de composants pour
+          assurer la continuité graphique et fonctionnelle.</p>
+      </div>
+      <div class="info-box">
+        <h3>PRÉSENCE EN LIGNE</h3>
+        <p>Participation à l'évolution du site Web et des interfaces de l'organisation. Intégration sémantique en HTML5
+          et CSS3 (Flexbox/Grid) à partir des maquettes fournies, en veillant scrupuleusement au respect des normes et
+          standards adoptés par le prestataire informatique.</p>
+      </div>
+      <div class="info-box">
+        <h3>VALORISATION & VISIBILITÉ</h3>
+        <p>Valorisation de l'image de l'organisation sur les médias numériques à travers l'optimisation des interfaces.
+          Actions de référencement des services en ligne, mesure de leur visibilité via des audits de performance, et
+          sensibilisation aux critères du SEO technique.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="planning-section" id="planning">
+    <h2 class="section-title">PLANNING<br><span class="outline">JOURNALIER</span></h2>
+    <div class="timeline">
+      <div class="time-item">
+        <div class="time-date">SEMAINE 1-2</div>
+        <div class="time-content">
+          <h4>ONBOARDING & IMMERSION</h4>
+          <p>Découverte des différents pôles de DIMO Software à Limonest. Installation de l'environnement technique sous
+            VS Code, configuration des accès Git, et découverte de la charte graphique globale de l'entreprise pour les
+            futures integrations.</p>
+        </div>
+      </div>
+      <div class="time-item">
+        <div class="time-date">SEMAINE 3-6</div>
+        <div class="time-content">
+          <h4>MAQUETTAGE & INTÉGRATION FRONT</h4>
+          <p>Analyse des maquettes fournies par l'équipe UI/UX et développement de composants d'interface réutilisables.
+            Intégration responsive en HTML5/CSS3 (Flexbox et Grid Layout) pour s'assurer d'un affichage parfait sur tous
+            les écrans.</p>
+        </div>
+      </div>
+
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-card">
+      <h2 class="section-title">HELLO<br>WORLD.</h2>
+      <p style="margin-bottom: 20px; font-weight: 700;">66 Rue du Professeur Ranvier, 69008 Lyon | 07 68 66 11 21</p>
+
+      <form class="contact-form" id="my-form" action="https://formspree.io/f/xpqnzoaw" method="POST">
+        <input type="text" name="name" placeholder="NOM" class="c-input" required>
+        <input type="email" name="email" placeholder="EMAIL" class="c-input" required>
+        <textarea name="message" placeholder="MESSAGE" class="c-input" rows="4" required></textarea>
+        <button type="submit" class="main-btn" id="submit-btn">ENVOYER</button>
+      </form>
+      <div id="success-message" style="display:none; margin-top:20px; font-family:'Archivo Black'; color:green;">
+        MERCI ! VOTRE MESSAGE A BIEN ÉTÉ ENVOYÉ À LOUAIY.
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

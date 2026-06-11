@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DÉTAILS | Formation HTML/CSS - Louaiy Letifi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #fafafa;
+        }
+
+        .projet-hero {
+            padding: 80px 5%;
+            background-color: var(--blue);
+            border-bottom: 4px solid black;
+        }
+
+        .projet-title {
+            font-family: 'Archivo Black';
+            font-size: clamp(2rem, 8vw, 5rem);
+            line-height: 1;
+        }
+
+        .projet-details {
+            padding: 60px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .main-desc {
+            border: 4px solid black;
+            padding: 30px;
+            background: white;
+            box-shadow: 10px 10px 0 black;
+        }
+
+        .main-desc p {
+            font-weight: 500;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .sidebar {
+            border: 4px solid black;
+            padding: 30px;
+            background: var(--yellow);
+            box-shadow: 10px 10px 0 black;
+            height: fit-content;
+        }
+
+        .sidebar h4 {
+            font-family: 'Archivo Black';
+            margin-bottom: 15px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            font-weight: 700;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 10px;
+            border-bottom: 2px solid black;
+            padding-bottom: 5px;
+        }
+
+        .projet-galerie {
+            padding: 60px 5%;
+            background-color: #eee;
+            border-top: 4px solid black;
+            border-bottom: 4px solid black;
+        }
+
+        .galerie-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .galerie-img {
+            border: 4px solid black;
+            box-shadow: 8px 8px 0 var(--pink);
+            overflow: hidden;
+        }
+
+        .galerie-img img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .back-btn {
+            background: var(--black);
+            color: white;
+            padding: 15px 25px;
+            font-family: 'Archivo Black';
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 5px 5px 0 var(--pink);
+            margin-top: 20px;
+            border: 4px solid black;
+            transition: all 0.15s ease;
+        }
+
+        .back-btn:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 3px 3px 0 var(--pink);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-cursor"></div>
+    <nav class="navbar">
+        <div class="logo">LOUAIY<span class="dot">.</span></div>
+        <a href="index.html" class="nav-cta">RETOUR ACCUEIL</a>
+    </nav>
+
+    <header class="projet-hero">
+        <div class="hero-container">
+            <span class="badge" style="background: white; color: black; transform: rotate(1deg);">PROJET ÉCOLE • ETUDE
+                DE CAS</span>
+            <h1 class="projet-title">FORMATION COMPLETE<br><span class="outline">HTML5 & CSS3</span></h1>
+            <a href="index.html#work" class="back-btn">← RETOUR AUX TRAVAUX</a>
+        </div>
+    </header>
+
+    <section class="projet-details">
+        <div class="main-desc">
+            <p>Au cours de ce module intensif, j'ai acquis une compréhension profonde de la structure du Web moderne.
+                L'objectif était de passer d'un simple maquettage à un code propre, sémantique et parfaitement optimisé.
+            </p>
+            <p>J'ai exploré l'architecture HTML5 sémantique pour structurer le contenu de manière logique, ce qui est
+                crucial pour l'accessibilité et le SEO technique.</p>
+            <p>Côté style, j'ai maîtrisé les puissants outils de mise en page comme Flexbox et Grid Layout pour créer
+                des interfaces fluides et entièrement responsives, capables de s'adaptation à tous les formats d'écrans.
+            </p>
+        </div>
+
+        <aside class="sidebar">
+            <h4>COMPÉTENCES BTS SIO</h4>
+            <ul>
+                <li>DÉVELOPPEMENT DE LA PRÉSENCE EN LIGNE <span
+                        style="display: block; font-size: 0.85rem; font-weight: normal; font-style: italic; margin-top: 2px; color: #333;">(Participation
+                        à l'évolution du site et référencement des services en ligne de l'organisation)</span></li>
+                <li>TRAVAIL EN MODE PROJET <span
+                        style="display: block; font-size: 0.85rem; font-weight: normal; font-style: italic; margin-top: 2px; color: #333;">(Analyse
+                        des objectifs, planification des activités et suivi des indicateurs du projet)</span></li>
+                <li>MISE À DISPOSITION D'UN SERVICE <span
+                        style="display: block; font-size: 0.85rem; font-weight: normal; font-style: italic; margin-top: 2px; color: #333;">(Réalisation
+                        des tests d'intégration et d'acceptation de l'interface utilisateur)</span></li>
+                <li>RÉPONSE AUX DEMANDES D'ÉVOLUTION <span
+                        style="display: block; font-size: 0.85rem; font-weight: normal; font-style: italic; margin-top: 2px; color: #333;">(Traitement
+                        et correction des demandes concernant les applicatifs web de l'entreprise)</span></li>
+                <li>DÉVELOPPEMENT PROFESSIONNEL <span
+                        style="display: block; font-size: 0.85rem; font-weight: normal; font-style: italic; margin-top: 2px; color: #333;">(Mise
+                        en place d'un environnement d'apprentissage personnel et gestion de la veille technique)</span>
+                </li>
+            </ul>
+        </aside>
+    </section>
+
+    <section class="projet-galerie">
+        <h2 class="section-title">GALERIE DE<br><span class="outline">LIVRABLES</span></h2>
+        <div class="galerie-grid">
+            <div class="galerie-img"><img src="dea_html codes list.webp"></div>
+            <div class="galerie-img" style="box-shadow: 8px 8px 0 var(--blue);"><img
+                    src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=800"></div>
+            <div class="galerie-img" style="box-shadow: 8px 8px 0 var(--yellow);"><img src="image-css.jpg"></div>
+        </div>
+    </section>
+
+    <section class="contact-section" style="background: white; border-top: 4px solid black; padding: 40px 5%;">
+        <div class="contact-card" style="box-shadow: 10px 10px 0 var(--black); background: var(--pink); padding: 30px;">
+            <h3 style="font-family:'Archivo Black'; font-size: 2rem; margin-bottom: 10px;">LOUAIY LETIFI</h3>
+            <p style="font-weight: 700; color: black;">66 Rue du Professeur Ranvier, 69008 Lyon | 07 68 66 11 21 |
+                louaiyletifi69@gmail.com</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
